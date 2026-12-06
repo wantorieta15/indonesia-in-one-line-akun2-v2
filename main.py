@@ -4,6 +4,8 @@ Writes one 240-character line promoting Indonesia to
 $MAKEFUN_OUTPUT_DIR/entry.txt. Scene: dawn on Mount Bromo — 5:12 a.m.,
 mist lifting off a 2,329-metre crater turning gold, a horseman grinning
 "Kopi dulu?", coffee for 10,000 rupiah, fourteen hours in the air.
+
+Reviser: v2 rebuild verified — ENTRY 240 chars, ValueError gate, direct write, python -O test-run OK.
 """
 
 import os
